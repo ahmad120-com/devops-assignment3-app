@@ -13,3 +13,5 @@ A small Flask web app that saves student records (name, roll no, course) in a My
   (taken from `git log`, not hard-coded).
 
 Live app: http://3.24.81.226
+
+Pipeline test push.
