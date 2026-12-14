@@ -14,4 +14,3 @@ A small Flask web app that saves student records (name, roll no, course) in a My
 
 Live app: http://3.24.81.226
 
-Pipeline test push.
